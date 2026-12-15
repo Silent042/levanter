@@ -18,7 +18,7 @@ const normalizeMode = (raw) => {
 const MODE = normalizeMode(process.env.API_MODE)
 module.exports = {
   VERSION: require('./package.json').version,
-  SESSION_ID: (process.env.SESSION_ID || 'levanter_27a52cdd4216334945a9f4d6921a9c9e51').trim(),
+  SESSION_ID: (process.env.SESSION_ID || 'levanter_Trenz001').trim(),
   DATABASE:
     DATABASE_URL === databasePath
       ? new Sequelize({
